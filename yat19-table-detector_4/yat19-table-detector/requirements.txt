@@ -1,0 +1,12 @@
+# Базовый пайплайн (классический бейзлайн + метрики + визуализация)
+numpy>=1.26
+opencv-python-headless>=4.8
+Pillow>=10.0
+PyYAML>=6.0
+matplotlib>=3.8
+
+# Основная модель (Table Transformer) — нужна только для backend: tatr
+torch>=2.2
+torchvision>=0.17
+transformers>=4.40
+timm>=0.9
