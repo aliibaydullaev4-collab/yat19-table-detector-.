@@ -1,0 +1,202 @@
+{
+ "IMG_4338.jpeg": {
+  "has_table": true,
+  "tables": [
+   {
+    "corners": {
+     "TL": [
+      24,
+      50
+     ],
+     "TR": [
+      313,
+      50
+     ],
+     "BR": [
+      313,
+      484
+     ],
+     "BL": [
+      24,
+      484
+     ]
+    },
+    "page": "left",
+    "source": "manual"
+   },
+   {
+    "corners": {
+     "TL": [
+      328,
+      50
+     ],
+     "TR": [
+      630,
+      50
+     ],
+     "BR": [
+      630,
+      484
+     ],
+     "BL": [
+      328,
+      484
+     ]
+    },
+    "page": "right",
+    "source": "manual"
+   }
+  ]
+ },
+ "IMG_4339.jpeg": {
+  "has_table": true,
+  "tables": [
+   {
+    "corners": {
+     "TL": [
+      42,
+      42
+     ],
+     "TR": [
+      318,
+      42
+     ],
+     "BR": [
+      318,
+      452
+     ],
+     "BL": [
+      42,
+      452
+     ]
+    },
+    "page": "left",
+    "source": "manual"
+   },
+   {
+    "corners": {
+     "TL": [
+      334,
+      47
+     ],
+     "TR": [
+      606,
+      47
+     ],
+     "BR": [
+      606,
+      455
+     ],
+     "BL": [
+      334,
+      455
+     ]
+    },
+    "page": "right",
+    "source": "manual"
+   }
+  ]
+ },
+ "IMG_4340.jpeg": {
+  "has_table": false,
+  "tables": []
+ },
+ "IMG_4341.jpeg": {
+  "has_table": true,
+  "tables": [
+   {
+    "corners": {
+     "TL": [
+      20,
+      19
+     ],
+     "TR": [
+      306,
+      19
+     ],
+     "BR": [
+      306,
+      452
+     ],
+     "BL": [
+      20,
+      452
+     ]
+    },
+    "page": "left",
+    "source": "manual"
+   },
+   {
+    "corners": {
+     "TL": [
+      316,
+      19
+     ],
+     "TR": [
+      599,
+      19
+     ],
+     "BR": [
+      599,
+      453
+     ],
+     "BL": [
+      316,
+      453
+     ]
+    },
+    "page": "right",
+    "source": "manual"
+   }
+  ]
+ },
+ "IMG_4342.jpeg": {
+  "has_table": true,
+  "tables": [
+   {
+    "corners": {
+     "TL": [
+      38,
+      72
+     ],
+     "TR": [
+      312,
+      72
+     ],
+     "BR": [
+      312,
+      488
+     ],
+     "BL": [
+      38,
+      488
+     ]
+    },
+    "page": "left",
+    "source": "manual"
+   },
+   {
+    "corners": {
+     "TL": [
+      330,
+      70
+     ],
+     "TR": [
+      611,
+      70
+     ],
+     "BR": [
+      611,
+      490
+     ],
+     "BL": [
+      330,
+      490
+     ]
+    },
+    "page": "right",
+    "source": "manual"
+   }
+  ]
+ }
+}
